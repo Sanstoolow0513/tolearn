@@ -1,0 +1,212 @@
+{
+  "main": {
+    "id": "13c8eedca5688e69",
+    "type": "split",
+    "children": [
+      {
+        "id": "d8fa51ac3f62d9a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "53921fec8d138286",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "04 - Transformer 架构详解.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "04 - Transformer 架构详解"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3d5bcba7ba780a21",
+    "type": "split",
+    "children": [
+      {
+        "id": "887eff4a3893fa6b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "62fee984286719c1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "e1fb6864d6228026",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "1a994caf275b1142",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ebf9415bff043295",
+    "type": "split",
+    "children": [
+      {
+        "id": "bbe5edbe60130663",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5e3b286965ddcd2c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "04 - Transformer 架构详解.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "bb3bf586d0e7de06",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "04 - Transformer 架构详解.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "2742777dee78d5e3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "60d035fc094ca598",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "2c90f9bd8194ac11",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "04 - Transformer 架构详解.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "53921fec8d138286",
+  "lastOpenFiles": [
+    "03 - 大语言模型如何工作.md",
+    "04 - Transformer 架构详解.md",
+    "02 - 什么是大语言模型.md",
+    "01 - 写在前面.md",
+    "file:C:/Users/sans/Desktop/hm-collection/hmjellyfin/README.md",
+    "00 - 目录.md",
+    "images/attention_formula.png",
+    "05 - 动手实现大语言模型.md",
+    "25 - 使用检索增强生成（RAG）.md",
+    "24 - 使用 LangChain.md",
+    "23 - 使用 OpenAI API.md",
+    "21 - 常用技术.md",
+    "17 - 随机失活（Dropout）.md",
+    "15 - 层归一化.md",
+    "10 - 输入嵌入.md"
+  ]
+}
